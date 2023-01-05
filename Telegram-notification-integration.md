@@ -13,7 +13,7 @@ jobs:
     steps:
     - name: Checking links
       id: checking
-      uses: ScholliYT/Broken-Links-Crawler-Action@v2
+      uses: ScholliYT/Broken-Links-Crawler-Action@v3
       with:
         website_url: 'https://tomstein.me'
     # Use the output from the `checking` step
